@@ -10,3 +10,6 @@ Skills demonstrated:
 -Using relative/absolute links
 -Using images
 -Basic git workflow skills
+
+Image Credits:
+-cheeseburger.jpg, amirali mirhashemian, https://unsplash.com/photos/burger-with-lettuce-and-tomatoes-sc5sTPMrVfk, free to use Unsplash license
