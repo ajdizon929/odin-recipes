@@ -14,6 +14,7 @@ Skills demonstrated:
 Recipe Credits:
 -Cheeseburger, France Cevallos, https://www.allrecipes.com/recipe/8489146/homemade-smash-burgers/
 -Leche Flan, Hannah, https://www.allrecipes.com/recipe/262423/leche-flan/
+-Lanzhou Beef Noodles, Wei Guo, https://redhousespice.com/lanzhou-beef-noodle-soup/
 
 Image Credits:
 -cheeseburger.jpg, amirali mirhashemian, https://unsplash.com/photos/burger-with-lettuce-and-tomatoes-sc5sTPMrVfk, free to use Unsplash license
